@@ -21,7 +21,7 @@ iOS の App Tracking Transparency（ATT）フレームワークに基づき、�
 
 ## 5. お問い合わせ
 本ポリシーに関するお問い合わせおよびデータに関するご相談は、以下の窓口までご連絡ください。
-連絡先：sk.games.support@gmail.com
+連絡先：[sk.games.support@gmail.com](mailto:sk.games.support@gmail.com)
 
 制定日：2026年12月18日
 最終更新日：2026年12月18日
