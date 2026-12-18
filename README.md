@@ -7,4 +7,4 @@
 
 ## お問い合わせ
 不具合報告やご意見は、以下までご連絡ください。
-- 連絡先：sk.games.support@gmail.com
+- 連絡先：[sk.games.support@gmail.com](mailto:sk.games.support@gmail.com)
